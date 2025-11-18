@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.rules {
+  text-align: center;
+  color: #94a3b8;
+}
+
+.players {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.player {
+  width: 45%;
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.choices button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #334155;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.choices button.active {
+  background: #3b82f6;
+}
+
+.play-btn,
+.reset-btn {
+  width: 48%;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.play-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.reset-btn {
+  background: #ef4444;
+  color: white;
+}
+
+#history {
+  background: #0f172a;
+  padding: 10px;
+  margin-top: 10px;
+  height: 150px;
+  overflow-y: auto;
+  border-radius: 8px;
+}
+
+.round-item {
+  padding: 6px 0;
+  border-bottom: 1px solid #334155;
+}
+
+.round-item:last-child {
+  border-bottom: none;
+}

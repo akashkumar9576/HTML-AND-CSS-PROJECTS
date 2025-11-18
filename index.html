@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gun-Water-Snake Game</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔫💧🐍 Gun — Water — Snake (10 Rounds)</h1>
+    <p class="rules">Gun kills Snake • Snake drinks Water • Water douses Gun</p>
+
+    <div class="players">
+      <div class="player">
+        <h2>Player 1</h2>
+        <div class="choices" id="p1Choices">
+          <button data-choice="Gun">🔫 Gun</button>
+          <button data-choice="Water">💧 Water</button>
+          <button data-choice="Snake">🐍 Snake</button>
+        </div>
+      </div>
+
+      <div class="player">
+        <h2>Player 2</h2>
+        <div class="choices" id="p2Choices">
+          <button data-choice="Gun">🔫 Gun</button>
+          <button data-choice="Water">💧 Water</button>
+          <button data-choice="Snake">🐍 Snake</button>
+        </div>
+      </div>
+    </div>
+
+    <button id="playRound" class="play-btn">Play Round</button>
+    <button id="resetBtn" class="reset-btn">Reset</button>
+
+    <h3>Scoreboard</h3>
+    <p>Player 1: <span id="score1">0</span> | Player 2: <span id="score2">0</span></p>
+    <p>Rounds: <span id="roundCounter">0 / 10</span></p>
+
+    <h3>Last Round</h3>
+    <p id="lastRoundText">No rounds yet</p>
+
+    <h3>History</h3>
+    <div id="history"></div>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
